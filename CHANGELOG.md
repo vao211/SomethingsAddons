@@ -1,4 +1,13 @@
-﻿## [Current Version] 2026-11-9
+## [Current Version] 2026-12-03
+### Added
+* **Boss Strong Attack:** Bosses with 500+ Max HP (configurable) now have a 10% chance on hit to trigger 1–2 weighted special effects: **Shield Breaker**, **Stun**, **Knockback**, **Armor Breaker**, **Weakness**, **Exhausted**, and **Strong Force** (2x damage, TNT particles, and 4–6 block upward launch).
+* **New Attack Speed Mechanic:** Normal melee attacks with attack speed above `1.6` now have a 50% chance to scale damage by `attack_dmg * 1.6 / attack_speed`.
+
+### Changed & Fixed
+* **Pet Recall Improvements:** Now supports all `Tameable` mobs (including `AbstractHorseEntity` such as horses, donkeys, and mules) and immediately teleports lost, non-sitting pets to the owner's spawnpoint when their chunk unloads.
+* **Config Category:** Renamed the `gating` config category to `combat_mechanic`.
+
+## 2026-11-9
 * **Pet Healing Campfire:** Pet now can heal as player
 ## 2026-09-14
 ### Added

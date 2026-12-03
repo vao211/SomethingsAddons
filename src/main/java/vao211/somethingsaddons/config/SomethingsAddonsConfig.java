@@ -15,21 +15,49 @@ public class SomethingsAddonsConfig extends MidnightConfig {
     public static List<String> protectedBlocksFromBoss = new ArrayList<>();
 
 
-    @Entry(category = "gating")
+    @Entry(category = "combat_mechanic")
     public static boolean applyDmgGating = true;
-    @Entry(category = "gating", min = 1.0)
+    @Entry(category = "combat_mechanic", min = 1.0)
     public static double hpToApplyDmgGating = 200.0D;
-    @Entry(category = "gating", min = 0.01, max = 1.0)
+    @Entry(category = "combat_mechanic", min = 0.01, max = 1.0)
     public static double maxDamagePercentPerHit = 0.1D; // 0.1 = 10%
 
-    @Entry(category = "gating")
+    @Entry(category = "combat_mechanic")
     public static boolean applyHealGating = false;
-    @Entry(category = "gating", min = 0.01, max = 1.0)
+    @Entry(category = "combat_mechanic", min = 0.01, max = 1.0)
     public static double maxHealPercentPerSecond = 0.05D;
-    @Entry(category = "gating")
+    @Entry(category = "combat_mechanic")
     public static boolean applyBossKnockbackImmunity = true;
-    @Entry(category = "gating", min = 1.0)
+    @Entry(category = "combat_mechanic", min = 1.0)
     public static double hpToApplyKnockbackImmunity = 150.0D;
+
+    @Entry(category = "combat_mechanic")
+    public static boolean enableBossStrongAttack = true;
+    @Entry(category = "combat_mechanic", min = 1.0)
+    public static double minHpForStrongAttack = 500.0D;
+    @Entry(category = "combat_mechanic", min = 0.0, max = 1.0)
+    public static double strongAttackChance = 0.1D;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int shieldBreakerWeight = 3;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int stunWeight = 1;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int knockbackWeight = 2;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int armorBreakerWeight = 1;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int weaknessWeight = 1;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int exhaustedWeight = 1;
+    @Entry(category = "combat_mechanic", min = 0)
+    public static int strongForceWeight = 1;
+    @Entry(category = "combat_mechanic", min = 1)
+    public static int minStrongAttackEffect = 1;
+    @Entry(category = "combat_mechanic", min = 1)
+    public static int maxStrongAttackEffect = 2;
+
+    @Entry(category = "combat_mechanic")
+    public static boolean enableNewAttackSpeedMechanic = true;
 
     @Entry(category = "limiter")
     public static boolean enableEnchantmentLimit = false;

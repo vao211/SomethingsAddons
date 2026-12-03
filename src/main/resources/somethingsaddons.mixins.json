@@ -6,9 +6,11 @@
   "mixins": [
     "AnvilMenuMixin",
     "ArmorWeightMixin",
+    "CombatMechanicsMixin",
     "DamageAndHealingMixin",
     "DropLimitMixin",
     "EnderDragonEntityMixin",
+    "EntityUnloadPetMixin",
     "InfuserMenuMixin",
     "ItemEntityMixin",
     "LivingEntityMixin",

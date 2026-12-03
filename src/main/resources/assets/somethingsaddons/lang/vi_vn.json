@@ -1,4 +1,4 @@
-﻿{
+{
   "somethingsaddons.midnightconfig.category.config_dmg_and_healing": "Kiểm Soát Sát Thương & Hồi Máu",
   "somethingsaddons.midnightconfig.enableDmgAndHealingControl": "Bật Kiểm Soát Sát Thương/Hồi Máu",
   "somethingsaddons.midnightconfig.enableDmgAndHealingControl.tooltip": "Bật/tắt cơ chế giới hạn sát thương nhận vào tối thiểu và lượng hồi máu tối đa.",
@@ -46,7 +46,7 @@
   "somethingsaddons.midnightconfig.title": "Cấu Hình Somethings Addons",
 
   "somethingsaddons.midnightconfig.category.protection": "Bảo Vệ & Tiện Ích",
-  "somethingsaddons.midnightconfig.category.gating": "Cơ Chế Chiến Đấu",
+  "somethingsaddons.midnightconfig.category.combat_mechanic": "Cơ Chế Chiến Đấu",
   "somethingsaddons.midnightconfig.category.wither": "Wither",
 
   "somethingsaddons.midnightconfig.protectCreativePlayer": "Bảo Vệ Người Chơi Sáng Tạo",
@@ -72,6 +72,33 @@
 
   "somethingsaddons.midnightconfig.hpToApplyKnockbackImmunity": "HP Tối Thiểu Để Miễn Nhiễm",
   "somethingsaddons.midnightconfig.hpToApplyKnockbackImmunity.tooltip": "Thực thể phải có lượng máu tối đa lớn hơn hoặc bằng mức này để được kháng bật lùi.",
+
+  "somethingsaddons.midnightconfig.enableBossStrongAttack": "Bật Đòn Đánh Mạnh Của Boss",
+  "somethingsaddons.midnightconfig.enableBossStrongAttack.tooltip": "Cho phép Boss có máu cao tung ra các hiệu ứng đặc biệt theo trọng số khi đánh trúng người chơi.",
+  "somethingsaddons.midnightconfig.minHpForStrongAttack": "HP Tối Thiểu Để Đánh Mạnh",
+  "somethingsaddons.midnightconfig.minHpForStrongAttack.tooltip": "Lượng máu tối đa tối thiểu để Boss có thể kích hoạt Đòn Đánh Mạnh.",
+  "somethingsaddons.midnightconfig.strongAttackChance": "Tỷ Lệ Đòn Đánh Mạnh",
+  "somethingsaddons.midnightconfig.strongAttackChance.tooltip": "Xác suất (0.0 đến 1.0) Boss kích hoạt Đòn Đánh Mạnh khi đánh trúng.",
+  "somethingsaddons.midnightconfig.shieldBreakerWeight": "Trọng Số Phá Khiên",
+  "somethingsaddons.midnightconfig.shieldBreakerWeight.tooltip": "Trọng số cho Phá Khiên (mất 5% độ bền khiên + vô hiệu khiên 5-20s nếu đang chặn).",
+  "somethingsaddons.midnightconfig.stunWeight": "Trọng Số Choáng",
+  "somethingsaddons.midnightconfig.stunWeight.tooltip": "Trọng số cho Choáng (làm choáng người chơi trúng đòn trong 2-5s).",
+  "somethingsaddons.midnightconfig.knockbackWeight": "Trọng Số Đẩy Lùi",
+  "somethingsaddons.midnightconfig.knockbackWeight.tooltip": "Trọng số cho Đẩy Lùi (hất lùi tương đương Knockback II).",
+  "somethingsaddons.midnightconfig.armorBreakerWeight": "Trọng Số Phá Giáp",
+  "somethingsaddons.midnightconfig.armorBreakerWeight.tooltip": "Trọng số cho Phá Giáp (mất 5% độ bền giáp + giảm 35% giáp & chống chịu trong 5-10s).",
+  "somethingsaddons.midnightconfig.weaknessWeight": "Trọng Số Suy Yếu",
+  "somethingsaddons.midnightconfig.weaknessWeight.tooltip": "Trọng số cho Suy Yếu (gây Weakness II trong 3-7s).",
+  "somethingsaddons.midnightconfig.exhaustedWeight": "Trọng Số Kiệt Sức",
+  "somethingsaddons.midnightconfig.exhaustedWeight.tooltip": "Trọng số cho Kiệt Sức (gây Mining Fatigue II & Slowness II trong 3-7s).",
+  "somethingsaddons.midnightconfig.strongForceWeight": "Trọng Số Lực Mạnh",
+  "somethingsaddons.midnightconfig.strongForceWeight.tooltip": "Trọng số cho Lực Mạnh (gấp đôi sát thương, nổ hạt TNT và hất tung lên 4-6 block).",
+  "somethingsaddons.midnightconfig.minStrongAttackEffect": "Số Hiệu Ứng Tối Thiểu",
+  "somethingsaddons.midnightconfig.minStrongAttackEffect.tooltip": "Số hiệu ứng riêng biệt tối thiểu được chọn mỗi lần Đòn Đánh Mạnh.",
+  "somethingsaddons.midnightconfig.maxStrongAttackEffect": "Số Hiệu Ứng Tối Đa",
+  "somethingsaddons.midnightconfig.maxStrongAttackEffect.tooltip": "Số hiệu ứng riêng biệt tối đa được chọn mỗi lần Đòn Đánh Mạnh.",
+  "somethingsaddons.midnightconfig.enableNewAttackSpeedMechanic": "Bật Cơ Chế Tốc Đánh Mới",
+  "somethingsaddons.midnightconfig.enableNewAttackSpeedMechanic.tooltip": "Nếu tốc đánh vượt quá 1.6, các đòn đánh thường có 50% tỷ lệ tính sát thương = attack_dmg * 1.6 / attack_speed.",
 
   "somethingsaddons.midnightconfig.globalBedrockProtection": "Bảo Vệ Bedrock Toàn Cầu",
   "somethingsaddons.midnightconfig.globalBedrockProtection.tooltip": "Ngăn chặn MỌI quái vật hay boss từ các mod khác phá vỡ Bedrock hoặc các khối chống Wither.",

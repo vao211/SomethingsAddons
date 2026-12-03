@@ -1,4 +1,4 @@
-﻿{
+{
   "somethingsaddons.midnightconfig.category.config_dmg_and_healing": "Damage & Healing Control",
   "somethingsaddons.midnightconfig.enableDmgAndHealingControl": "Enable Damage & Healing Control",
   "somethingsaddons.midnightconfig.enableDmgAndHealingControl.tooltip": "Toggle the minimum damage taken and maximum healing mechanics.",
@@ -45,7 +45,7 @@
   "somethingsaddons.gui.pickup_lock.off": "🔓",
 
   "somethingsaddons.midnightconfig.category.protection": "Protection & Utilities",
-  "somethingsaddons.midnightconfig.category.gating": "Combat Mechanics",
+  "somethingsaddons.midnightconfig.category.combat_mechanic": "Combat Mechanics",
   "somethingsaddons.midnightconfig.category.wither": "Wither",
 
   "somethingsaddons.midnightconfig.title": "Somethings Addons Config",
@@ -73,6 +73,33 @@
 
   "somethingsaddons.midnightconfig.hpToApplyKnockbackImmunity": "Min HP for Knockback Immunity",
   "somethingsaddons.midnightconfig.hpToApplyKnockbackImmunity.tooltip": "Entities must have this much Max HP or more to be completely immune to knockback.",
+
+  "somethingsaddons.midnightconfig.enableBossStrongAttack": "Enable Boss Strong Attack",
+  "somethingsaddons.midnightconfig.enableBossStrongAttack.tooltip": "Allows high-HP bosses to trigger weighted special attacks when hitting players.",
+  "somethingsaddons.midnightconfig.minHpForStrongAttack": "Min HP for Strong Attack",
+  "somethingsaddons.midnightconfig.minHpForStrongAttack.tooltip": "Minimum Max HP required for an attacker to trigger Strong Attacks.",
+  "somethingsaddons.midnightconfig.strongAttackChance": "Strong Attack Chance",
+  "somethingsaddons.midnightconfig.strongAttackChance.tooltip": "Probability (0.0 to 1.0) of a boss triggering a Strong Attack on hit.",
+  "somethingsaddons.midnightconfig.shieldBreakerWeight": "Shield Breaker Weight",
+  "somethingsaddons.midnightconfig.shieldBreakerWeight.tooltip": "Weight for Shield Breaker (5% shield durability loss + 5-20s shield disable if blocking).",
+  "somethingsaddons.midnightconfig.stunWeight": "Stun Weight",
+  "somethingsaddons.midnightconfig.stunWeight.tooltip": "Weight for Stun (stuns hit player for 2-5s).",
+  "somethingsaddons.midnightconfig.knockbackWeight": "Knockback Weight",
+  "somethingsaddons.midnightconfig.knockbackWeight.tooltip": "Weight for Knockback (pushes player back like Knockback II).",
+  "somethingsaddons.midnightconfig.armorBreakerWeight": "Armor Breaker Weight",
+  "somethingsaddons.midnightconfig.armorBreakerWeight.tooltip": "Weight for Armor Breaker (5% armor durability loss + -35% armor & toughness for 5-10s).",
+  "somethingsaddons.midnightconfig.weaknessWeight": "Weakness Weight",
+  "somethingsaddons.midnightconfig.weaknessWeight.tooltip": "Weight for Weakness (applies Weakness II for 3-7s).",
+  "somethingsaddons.midnightconfig.exhaustedWeight": "Exhausted Weight",
+  "somethingsaddons.midnightconfig.exhaustedWeight.tooltip": "Weight for Exhausted (applies Mining Fatigue II & Slowness II for 3-7s).",
+  "somethingsaddons.midnightconfig.strongForceWeight": "Strong Force Weight",
+  "somethingsaddons.midnightconfig.strongForceWeight.tooltip": "Weight for Strong Force (2x damage, TNT particles, launches player 4-6 blocks up).",
+  "somethingsaddons.midnightconfig.minStrongAttackEffect": "Min Strong Attack Effects",
+  "somethingsaddons.midnightconfig.minStrongAttackEffect.tooltip": "Minimum number of distinct effects rolled per Strong Attack.",
+  "somethingsaddons.midnightconfig.maxStrongAttackEffect": "Max Strong Attack Effects",
+  "somethingsaddons.midnightconfig.maxStrongAttackEffect.tooltip": "Maximum number of distinct effects rolled per Strong Attack.",
+  "somethingsaddons.midnightconfig.enableNewAttackSpeedMechanic": "Enable New Attack Speed Mechanic",
+  "somethingsaddons.midnightconfig.enableNewAttackSpeedMechanic.tooltip": "If attack speed exceeds 1.6, normal melee hits have a 50% chance to deal damage * 1.6 / attackSpeed.",
 
   "somethingsaddons.midnightconfig.globalBedrockProtection": "Global Bedrock Protection",
   "somethingsaddons.midnightconfig.globalBedrockProtection.tooltip": "Prevents ANY modded boss or entity from breaking Bedrock or Wither-immune blocks.",
